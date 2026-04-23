@@ -1,0 +1,21 @@
+# Project specific
+programplan.xlsx
+
+# STM32CubeIDE
+.metadata/
+.settings/
+*.launch
+
+# Build directories
+Debug/
+Release/
+
+# Build artifacts
+*.o
+*.d
+*.elf
+*.bin
+*.map
+
+# Optional
+*.log
